@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/icon.ico">
+</head>
+<body>
+    <div class="container">
+        <h1>Dictionary</h1>
+        <div class="form">
+            <div class="word-form">
+                <label for="word">Enter a word</label>
+                <br>
+                <input type="text" name="word" id="word" placeholder="Enter a word">
+            </div>
+            <div class="btn">
+                <button onclick="enter()">Enter</button>
+                <button onclick="location.reload()">reset</button>
+            </div>
+        </div>
+        <div class="definition" id="definition">
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
